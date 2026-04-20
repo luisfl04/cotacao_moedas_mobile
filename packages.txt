@@ -1,0 +1,3 @@
+* PACOTES USADOS NA IMPLEMENTAÇÃO *
+
+- http: ^1.6.0
